@@ -1,4 +1,4 @@
-// Selector regression check. Facebook's real DOM can't be tested here; keep this fixture in step with what breaks in the wild.
+// Selector regression check. The site's real DOM can't be tested here; keep this fixture in step with what breaks in the wild.
 import test from "node:test";
 import assert from "node:assert/strict";
 import { JSDOM } from "jsdom";

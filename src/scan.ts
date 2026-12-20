@@ -4,7 +4,7 @@ export const SECTIONS = ["reels", "stories", "suggested"] as const;
 export type Section = (typeof SECTIONS)[number];
 export type Toggles = Record<Section, boolean>;
 
-// If Facebook changes its markup and blocking stops, these are the lists to update.
+// If the site changes its markup and blocking stops, these are the lists to update.
 const REEL_SELECTORS = [
 	'div[aria-label*="Reel"]',
 	'a[href*="/reel/"]',
@@ -77,7 +77,7 @@ function postContainer(el: HTMLElement): HTMLElement | null {
 }
 
 // Newer feed markup carries no role/pagelet markers: a unit is the child of the first ancestor with several tall, rendered children.
-// ponytail: layout-based (height > 150, 3 siblings); swap for a real marker if Facebook ever adds one.
+// ponytail: layout-based (height > 150, 3 siblings); swap for a real marker if the site ever adds one.
 function feedChild(el: HTMLElement): HTMLElement | null {
 	for (let cur = el; cur.parentElement && cur.tagName !== "BODY"; cur = cur.parentElement) {
 		let tall = 0;

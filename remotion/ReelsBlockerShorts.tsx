@@ -1,8 +1,8 @@
 import React from "react";
 import { AbsoluteFill } from "remotion";
-import { FacebookReelsBlockerPromo } from "./FacebookReelsBlockerPromo";
+import { ReelsBlockerPromo } from "./ReelsBlockerPromo";
 
-export const FacebookReelsBlockerShorts: React.FC = () => {
+export const ReelsBlockerShorts: React.FC = () => {
   return (
     <AbsoluteFill
       style={{
@@ -21,7 +21,7 @@ export const FacebookReelsBlockerShorts: React.FC = () => {
           transformOrigin: "center center",
         }}
       >
-        <FacebookReelsBlockerPromo />
+        <ReelsBlockerPromo />
       </div>
     </AbsoluteFill>
   );

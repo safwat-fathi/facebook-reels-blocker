@@ -1,10 +1,10 @@
-# Facebook Reels Blocker
+# Reels Blocker
 
-A browser extension that automatically blocks Facebook Reels content from appearing in your Facebook feed. Available for both Chrome and Firefox browsers.
+A browser extension that automatically blocks Reels content from appearing in your feed. Available for both Chrome and Firefox browsers.
 
 ## Features
 
-- Hides Facebook Reels in the feed, trays and sidebar/menu shortcuts, and redirects Reel pages to the home feed
+- Hides Reels in the feed, trays and sidebar/menu shortcuts, and redirects Reel pages to the home feed
 - Optional: hide the Stories tray and "Suggested for you" / "People you may know" units (off by default)
 - Master switch and per-section switches in the popup; changes apply immediately, no reload
 - Per-tab badge showing how many items were hidden
@@ -29,7 +29,7 @@ pnpm build          # dist/chrome and dist/firefox
 
 `src/scan.ts` finds Reel elements (links, labels, section headers) and tags their container with
 `data-reels-blocked="<section>"`. `src/content.ts` injects one stylesheet that hides the enabled sections, so toggling
-a switch just rewrites that stylesheet. A throttled MutationObserver picks up content Facebook adds later.
+a switch just rewrites that stylesheet. A throttled MutationObserver picks up content added dynamically later.
 `src/background.ts` redirects Reel URLs and sets the badge. `src/shared.ts` picks `browser` (Firefox, promises)
 over `chrome` and holds the setting defaults.
 
@@ -46,7 +46,7 @@ test/               node:test + jsdom
 
 Scripts: `pnpm build`, `build:chrome`, `build:firefox`, `typecheck`, `test`, `lint` (web-ext, Firefox build), `zip` (store packages in `dist/zip`).
 
-If Facebook changes its markup and something stops being hidden, update the selector lists at the top of `src/scan.ts`
+If the site changes its markup and something stops being hidden, update the selector lists at the top of `src/scan.ts`
 and add the offending snippet to `test/scan.test.mjs`.
 
 ## Contributing

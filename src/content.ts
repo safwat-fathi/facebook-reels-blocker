@@ -17,7 +17,7 @@ const run = () => {
 	timer = undefined;
 	if (cfg.enabled) report(scan(document, cfg));
 };
-// Facebook mutates constantly; coalesce bursts into one scan.
+// The page mutates constantly; coalesce bursts into one scan.
 const schedule = () => (timer ??= window.setTimeout(run, 250));
 const observer = new MutationObserver(schedule);
 

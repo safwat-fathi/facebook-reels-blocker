@@ -1,7 +1,7 @@
 {
-	"name": "facebook-reels-blocker",
+	"name": "reels-blocker",
 	"version": "0.3.1",
-	"description": "web extension to block facebook reels in your feed",
+	"description": "web extension to block reels in your feed",
 	"scripts": {
 		"build": "node scripts/build.mjs",
 		"build:chrome": "node scripts/build.mjs chrome",
@@ -11,9 +11,9 @@
 		"lint": "npx --yes web-ext lint -s dist/firefox",
 		"zip": "npx --yes web-ext build -s dist/chrome -a dist/zip -n chrome.zip --overwrite-dest && npx --yes web-ext build -s dist/firefox -a dist/zip -n firefox.zip --overwrite-dest",
 		"video": "remotion studio remotion/index.ts",
-		"video:render": "remotion render remotion/index.ts FacebookReelsBlockerPromo out/promo.mp4",
-		"video:render:shorts": "remotion render remotion/index.ts FacebookReelsBlockerShorts out/promo-shorts.mp4",
-		"video:still": "remotion still remotion/index.ts FacebookReelsBlockerPromo out/thumbnail.png --frame=260"
+		"video:render": "remotion render remotion/index.ts ReelsBlockerPromo out/promo.mp4",
+		"video:render:shorts": "remotion render remotion/index.ts ReelsBlockerShorts out/promo-shorts.mp4",
+		"video:still": "remotion still remotion/index.ts ReelsBlockerPromo out/thumbnail.png --frame=260"
 	},
 	"author": "Safwat Fathi",
 	"license": "MIT",

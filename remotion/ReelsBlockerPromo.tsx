@@ -7,7 +7,7 @@ import { SolutionScene } from "./scenes/SolutionScene";
 import { ActionScene } from "./scenes/ActionScene";
 import { OutroScene } from "./scenes/OutroScene";
 
-export const FacebookReelsBlockerPromo: React.FC = () => {
+export const ReelsBlockerPromo: React.FC = () => {
   return (
     <TransitionSeries>
       {/* Scene 1: The Problem (Frames 0 - 120) */}

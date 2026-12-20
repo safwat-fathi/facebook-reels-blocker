@@ -112,7 +112,7 @@ export const OutroScene: React.FC = () => {
             textShadow: "0 4px 30px rgba(0, 0, 0, 0.9)",
           }}
         >
-          Reclaim Your Facebook Feed.
+          Reclaim Your Feed.
         </h1>
 
         <p
@@ -228,7 +228,7 @@ export const OutroScene: React.FC = () => {
       >
         <span>Safwat Fathi</span>
         <span style={{ margin: "0 8px" }}>•</span>
-        <span>facebook-reels-blocker v0.3.0</span>
+        <span>reels-blocker v0.3.0</span>
         <span style={{ margin: "0 8px" }}>•</span>
         <span>github.com/safwat-fathi/facebook-reels-blocker</span>
       </div>

@@ -72,7 +72,7 @@ export const PopupModal: React.FC<PopupModalProps> = ({
               letterSpacing: "-0.01em",
             }}
           >
-            Facebook Reels Blocker
+            Reels Blocker
           </h2>
           <span style={{ fontSize: 11, color: "#94A3B8" }}>
             Clean Feed Extension
@@ -149,7 +149,7 @@ export const PopupModal: React.FC<PopupModalProps> = ({
           color: "#94A3B8",
         }}
       >
-        Toggle the switch to instantly hide or show Facebook Reels in your
+        Toggle the switch to instantly hide or show Reels in your
         timeline.
       </p>
 

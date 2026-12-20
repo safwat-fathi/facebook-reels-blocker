@@ -1,7 +1,7 @@
 import React from "react";
 import { Composition, Folder } from "remotion";
-import { FacebookReelsBlockerPromo } from "./FacebookReelsBlockerPromo";
-import { FacebookReelsBlockerShorts } from "./FacebookReelsBlockerShorts";
+import { ReelsBlockerPromo } from "./ReelsBlockerPromo";
+import { ReelsBlockerShorts } from "./ReelsBlockerShorts";
 import { ProblemScene } from "./scenes/ProblemScene";
 import { SolutionScene } from "./scenes/SolutionScene";
 import { ActionScene } from "./scenes/ActionScene";
@@ -12,8 +12,8 @@ export const RemotionRoot: React.FC = () => {
     <>
       {/* 15-Second Master Landscape Promo (1920x1080, 30fps) */}
       <Composition
-        id="FacebookReelsBlockerPromo"
-        component={FacebookReelsBlockerPromo}
+        id="ReelsBlockerPromo"
+        component={ReelsBlockerPromo}
         durationInFrames={450}
         fps={30}
         width={1920}
@@ -22,8 +22,8 @@ export const RemotionRoot: React.FC = () => {
 
       {/* 15-Second Vertical Short for Reels/Shorts/TikTok (1080x1920, 30fps) */}
       <Composition
-        id="FacebookReelsBlockerShorts"
-        component={FacebookReelsBlockerShorts}
+        id="ReelsBlockerShorts"
+        component={ReelsBlockerShorts}
         durationInFrames={450}
         fps={30}
         width={1080}

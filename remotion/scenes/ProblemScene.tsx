@@ -135,7 +135,7 @@ export const ProblemScene: React.FC = () => {
             textShadow: "0 4px 24px rgba(0, 0, 0, 0.8)",
           }}
         >
-          Facebook Reels Are Hijacking Your Feed.
+          Reels Are Hijacking Your Feed.
         </h1>
 
         <p

@@ -159,7 +159,7 @@ export const SolutionScene: React.FC = () => {
             textShadow: "0 4px 30px rgba(0, 0, 0, 0.9)",
           }}
         >
-          Facebook Reels Blocker
+          Reels Blocker
         </h1>
 
         <p

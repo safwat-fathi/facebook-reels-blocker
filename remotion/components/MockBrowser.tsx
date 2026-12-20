@@ -13,7 +13,7 @@ type MockBrowserProps = {
 
 export const MockBrowser: React.FC<MockBrowserProps> = ({
   children,
-  url = "https://www.facebook.com",
+  url = "https://social.example",
   extensionActive = true,
   highlightExtension = false,
   width = "100%",
@@ -81,9 +81,9 @@ export const MockBrowser: React.FC<MockBrowserProps> = ({
               fontWeight: 900,
             }}
           >
-            f
+            S
           </div>
-          <span>Facebook</span>
+          <span>Social Feed</span>
         </div>
 
         {/* URL Address Bar */}
@@ -106,7 +106,7 @@ export const MockBrowser: React.FC<MockBrowserProps> = ({
             <rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
             <path d="M7 11V7a5 5 0 0 1 10 0v4" />
           </svg>
-          <span style={{ color: "#E4E6EB", fontWeight: 500 }}>facebook.com</span>
+          <span style={{ color: "#E4E6EB", fontWeight: 500 }}>social.example</span>
         </div>
 
         {/* Browser Action Icons & Extension Icon */}

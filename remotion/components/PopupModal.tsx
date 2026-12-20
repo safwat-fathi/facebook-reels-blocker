@@ -165,7 +165,7 @@ export const PopupModal: React.FC<PopupModalProps> = ({
           color: "#64748B",
         }}
       >
-        <span>v0.3.0 • Safwat Fathi</span>
+        <span>v0.3.1 • Safwat Fathi</span>
         <span
           style={{
             display: "inline-block",

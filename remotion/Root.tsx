@@ -6,6 +6,7 @@ import { ProblemScene } from "./scenes/ProblemScene";
 import { SolutionScene } from "./scenes/SolutionScene";
 import { ActionScene } from "./scenes/ActionScene";
 import { OutroScene } from "./scenes/OutroScene";
+import { ShotBefore, ShotAfter, ShotControls, PromoTile } from "./Screenshots";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -29,6 +30,13 @@ export const RemotionRoot: React.FC = () => {
         width={1080}
         height={1920}
       />
+
+      <Folder name="Store">
+        <Composition id="Shot1-Before" component={ShotBefore} durationInFrames={1} fps={30} width={1280} height={800} />
+        <Composition id="Shot2-After" component={ShotAfter} durationInFrames={1} fps={30} width={1280} height={800} />
+        <Composition id="Shot3-Controls" component={ShotControls} durationInFrames={1} fps={30} width={1280} height={800} />
+        <Composition id="PromoTile" component={PromoTile} durationInFrames={1} fps={30} width={440} height={280} />
+      </Folder>
 
       {/* Connected Individual Scene Compositions for Studio Editing */}
       <Folder name="Scenes">
